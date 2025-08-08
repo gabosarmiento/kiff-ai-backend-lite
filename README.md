@@ -39,7 +39,7 @@ terraform apply
 
 ## Environment Variables
 
-Copy `.env.example` to `.env` and configure:
+Copy `.env.template` to `.env` and configure:
 
 - `GROQ_API_KEY` - Groq API key
 - `DATABASE_URL` - PostgreSQL connection string  
