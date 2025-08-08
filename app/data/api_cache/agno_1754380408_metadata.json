@@ -1,0 +1,25 @@
+{
+  "api_name": "agno",
+  "display_name": "AGNO Framework",
+  "cache_key": "agno_1754380408",
+  "status": "cached",
+  "knowledge_base_path": "/Users/caroco/Gabo-Dev/kiff-ai/backend/app/data/api_cache/agno_1754380408.db",
+  "original_indexing_cost": 0.0,
+  "fractional_cost": 0.2,
+  "total_urls_indexed": 1,
+  "tokens_used": 0,
+  "model_used": "llama-3.3-70b-versatile",
+  "created_at": "2025-08-05T07:53:28.311083+00:00",
+  "admin_batch_id": "admin_batch_b3faed8f",
+  "usage_count": 0,
+  "metadata": {
+    "api_category": "frameworks",
+    "api_priority": "CRITICAL",
+    "documentation_urls": [
+      "https://docs.agno.com/llms-full.txt"
+    ],
+    "discovery_method": "comprehensive_file_analysis",
+    "total_discovered_urls": 1,
+    "documentation_urls_count": 1
+  }
+}

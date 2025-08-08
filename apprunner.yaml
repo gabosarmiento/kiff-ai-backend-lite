@@ -1,0 +1,20 @@
+version: 1.0
+runtime: docker
+build:
+  commands:
+    build:
+      - echo "Building Kiff AI Backend Lite with Docker"
+      - docker build -t kiff-ai-backend-lite .
+run:
+  runtime-version: latest
+  command: python -m uvicorn app.main:app --host 0.0.0.0 --port 8000
+  network:
+    port: 8000
+    env: PORT
+  env:
+    - name: PORT
+      value: "8000"
+    - name: PYTHONPATH
+      value: "/app"
+    - name: ENVIRONMENT
+      value: "production"

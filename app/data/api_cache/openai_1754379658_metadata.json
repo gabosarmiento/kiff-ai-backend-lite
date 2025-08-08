@@ -1,0 +1,27 @@
+{
+  "api_name": "openai",
+  "display_name": "OpenAI",
+  "cache_key": "openai_1754379658",
+  "status": "cached",
+  "knowledge_base_path": "/Users/caroco/Gabo-Dev/kiff-ai/backend/app/data/api_cache/openai_1754379658.db",
+  "original_indexing_cost": 0.0,
+  "fractional_cost": 0.2,
+  "total_urls_indexed": 6,
+  "tokens_used": 0,
+  "model_used": "llama-3.3-70b-versatile",
+  "created_at": "2025-08-05T07:40:58.799754+00:00",
+  "admin_batch_id": "admin_batch_48dccaa2",
+  "usage_count": 0,
+  "metadata": {
+    "api_category": "ai_ml",
+    "api_priority": "CRITICAL",
+    "documentation_urls": [
+      "https://platform.openai.com/docs/introduction",
+      "https://platform.openai.com/docs/api-reference",
+      "https://platform.openai.com/docs/guides/text-generation",
+      "https://platform.openai.com/docs/guides/vision",
+      "https://platform.openai.com/docs/guides/function-calling",
+      "https://platform.openai.com/docs/guides/assistants"
+    ]
+  }
+}

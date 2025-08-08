@@ -1,0 +1,6 @@
+• https://stripe.com/docs
+• https://stripe.com/docs/api
+• https://stripe.com/docs/payments
+• https://stripe.com/docs/billing
+• https://stripe.com/docs/connect
+• https://stripe.com/docs/identity
